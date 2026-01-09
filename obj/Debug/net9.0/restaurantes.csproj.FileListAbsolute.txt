@@ -12,3 +12,4 @@ C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\ref
 C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.pdb
 C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.genruntimeconfig.cache
 C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\ref\restaurantes.dll
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.sourcelink.json
