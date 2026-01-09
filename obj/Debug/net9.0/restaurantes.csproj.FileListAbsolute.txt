@@ -1,0 +1,14 @@
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\bin\Debug\net9.0\restaurantes.exe
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\bin\Debug\net9.0\restaurantes.deps.json
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\bin\Debug\net9.0\restaurantes.runtimeconfig.json
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\bin\Debug\net9.0\restaurantes.dll
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\bin\Debug\net9.0\restaurantes.pdb
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.AssemblyInfoInputs.cache
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.AssemblyInfo.cs
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.csproj.CoreCompileInputs.cache
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.dll
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\refint\restaurantes.dll
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.pdb
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\restaurantes.genruntimeconfig.cache
+C:\Users\Leyla\OneDrive\Escritorio\restaurante\restaurantes\obj\Debug\net9.0\ref\restaurantes.dll
